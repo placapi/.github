@@ -34,6 +34,7 @@ curl -X POST 'https://placapi.com/api/consulta' \
 | **[placapi-openapi](https://github.com/placapi/placapi-openapi)** | Especificación OpenAPI 3.1 y colección de Postman. Genera un cliente en cualquier lenguaje. |
 | **[placapi-node](https://github.com/placapi/placapi-node)** | Cliente oficial para Node.js y TypeScript. Sin dependencias. |
 | **[runt-simit-colombia](https://github.com/placapi/runt-simit-colombia)** | Guía abierta sobre qué publica de verdad cada fuente oficial — y qué casi todo el mundo publica mal. |
+| **[placapi.github.io](https://github.com/placapi/placapi.github.io)** | El sitio de la referencia abierta: el OpenAPI renderizado en [placapi.github.io](https://placapi.github.io). |
 
 ## Qué se puede consultar
 

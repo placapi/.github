@@ -9,7 +9,7 @@
   <a href="https://placapi.com"><img alt="Sitio" src="https://img.shields.io/badge/web-placapi.com-006d37?style=flat-square"></a>
   <a href="https://placapi.com/docs"><img alt="Docs" src="https://img.shields.io/badge/docs-referencia-4f6073?style=flat-square"></a>
   <a href="https://placapi.com/openapi.json"><img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-3.1-006d37?style=flat-square"></a>
-  <img alt="Endpoints" src="https://img.shields.io/badge/endpoints-35-4f6073?style=flat-square">
+  <img alt="Endpoints" src="https://img.shields.io/badge/endpoints-52-4f6073?style=flat-square">
 </p>
 
 ---
@@ -24,7 +24,7 @@ el avalúo. No hay API pública oficial para desarrolladores en ninguna de esas 
 curl -X POST 'https://placapi.com/api/consulta' \
   -H 'x-api-key: pk_live_TU_CLAVE' \
   -H 'content-type: application/json' \
-  -d '{"placa":"ABC123","docType":"CC","docNumber":"1010111935"}'
+  -d '{"placa":"ABC123","docType":"CC","docNumber":"1020304050"}'
 ```
 
 ## Repositorios

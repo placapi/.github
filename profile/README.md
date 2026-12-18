@@ -9,7 +9,7 @@
   <a href="https://placapi.com"><img alt="Sitio" src="https://img.shields.io/badge/web-placapi.com-006d37?style=flat-square"></a>
   <a href="https://placapi.com/docs"><img alt="Docs" src="https://img.shields.io/badge/docs-referencia-4f6073?style=flat-square"></a>
   <a href="https://placapi.com/openapi.json"><img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-3.1-006d37?style=flat-square"></a>
-  <img alt="Endpoints" src="https://img.shields.io/badge/endpoints-52-4f6073?style=flat-square">
+  <img alt="Endpoints" src="https://img.shields.io/badge/endpoints-89-4f6073?style=flat-square">
 </p>
 
 ---
@@ -33,6 +33,9 @@ curl -X POST 'https://placapi.com/api/consulta' \
 |---|---|
 | **[placapi-openapi](https://github.com/placapi/placapi-openapi)** | Especificación OpenAPI 3.1 y colección de Postman. Genera un cliente en cualquier lenguaje. |
 | **[placapi-node](https://github.com/placapi/placapi-node)** | Cliente oficial para Node.js y TypeScript. Sin dependencias. |
+| **[placapi-mcp](https://github.com/placapi/placapi-mcp)** | Servidor MCP: las 89 consultas como herramientas para Claude, Cursor, VS Code y otros agentes de IA. |
+| **[placapi-python](https://github.com/placapi/placapi-python)** | Cliente oficial para Python. Sin dependencias. |
+| **[placapi-apify](https://github.com/placapi/placapi-apify)** | Actor de Apify para consultar vehículos de Colombia en lote. |
 | **[runt-simit-colombia](https://github.com/placapi/runt-simit-colombia)** | Guía abierta sobre qué publica de verdad cada fuente oficial — y qué casi todo el mundo publica mal. |
 | **[placapi.github.io](https://github.com/placapi/placapi.github.io)** | El sitio de la referencia abierta: el OpenAPI renderizado en [placapi.github.io](https://placapi.github.io). |
 
@@ -49,7 +52,7 @@ pago, resoluciones y paz y salvo de tránsito.
 **Personas** — licencias de conducción, antecedentes disciplinarios, fiscales y judiciales,
 listas restrictivas OFAC, RUES, SISBEN, RUAF, SECOP y rama judicial.
 
-**Fuera de Colombia** — consulta por placa en Perú y México.
+**Fuera de Colombia** — además, vehículos de Perú, Chile, México y Ecuador con la misma API key.
 
 ## Cómo se cobra
 
